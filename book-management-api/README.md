@@ -143,7 +143,7 @@ Response (`404 Not Found`):
 }
 ```
 
-## 7. Week 3 Concepts Demonstrated
+## 7. Concepts Demonstrated
 
 - **Node.js vs. Browser JavaScript:** There is no DOM, `window`, or `document` here. Instead, `books.js` reads files from the local disk, `config.js` reads `process.env`, and `server.js` opens a port to listen for HTTP requests.
 - **Asynchronous File Operations & the Event Loop:** In `books.js`, `loadBooks()` reads `books.json` with `await readFile(...)` from `node:fs/promises`, keeping startup file I/O non-blocking on the event loop.
